@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f9;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        #logo {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 60px;  /* Adjust the size of the logo */
+            height: 60px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: #555;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #f4f4f9;
+        }
+
+        .container {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 500px;
+            margin: auto;
+            padding: 1rem;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 0.8rem;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-form input:focus, .contact-form textarea:focus {
+            border-color: #333;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .contact-form button {
+            padding: 0.8rem;
+            font-size: 1.1rem;
+            color: #fff;
+            background: #333;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #333;
+            color: #fff;
+        }
+
+        .fade-in {
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .contact-form input, .contact-form textarea {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            nav a {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Logo image in the top-left corner -->
+        <img id="logo" src="SEBGHAT.jpg" alt="Logo">
+        <h1 class="fade-in">SEBGHATULLAH Rasikh Alemi</h1>
+        <p class="fade-in">Welcome to my world of creativity!</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <section id="about" class="section">
+            <h2 class="fade-in">About Me</h2>
+            <p>Hi! I'm Sabghatullah Rasikh Alami, a passionate Front-End Developer who loves creating interactive and beautiful websites. I am currently a Computer Science student with a keen interest in web development and digital design. I have 2 years of experience working with Hilal TV in program broadcasting and 3 years of experience at National TV in technical directing. Additionally, I have strong skills in general computer operations and problem-solving.</p>
+            <p><strong>Age:</strong> 23</p>
+            <p><strong>Education:</strong> Student of Computer Science</p>
+            <p><strong>Work Experience:</strong></p>
+            <ul>
+                <li>2 years in program broadcasting at Hilal TV</li>
+                <li>3 years as a technical director at National TV</li>
+            </ul>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Python</p>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="fade-in">Projects</h2>
+            <ul>
+                <li><strong>Project 1:</strong> Responsive Website - <a href="#">View Live</a></li>
+                <li><strong>Project 2:</strong> JavaScript Game - <a href="#">View Live</a></li>
+                <li><strong>Project 3:</strong> React Portfolio - <a href="#">View Live</a></li>
+            </ul>
+        </section>
+
+        <section id="contact" class="section">
+            <h2 class="fade-in">Contact</h2>
+            <p>If you'd like to work with me, feel free to reach out!</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <p>Email: <a href="mailto:sebghata86@gmail.com">sebghata86@gmail.com</a></p>
+            <p>Phone: <a href="tel:+93772741889">+93772741889</a></p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Sabghatullah Rasikh Alami. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
